@@ -1,0 +1,21 @@
+*Here are the contents for the file: /html-project/html-project/basics.css*
+
+/* Universal selector to set the font family for all elements */
+* {
+    font-family: Arial, sans-serif;
+}
+
+/* Styling for the <div> element */
+div {
+    background-color: #f0f0f0;
+    padding: 20px;
+}
+
+/* ID selector for the #special element */
+#special {
+    border: 2px solid #007BFF;
+    margin: 15px 0;
+}
+
+/* Uncomment the following line to set a background color for the body */
+/* body { background-color: #ffffff; } */
